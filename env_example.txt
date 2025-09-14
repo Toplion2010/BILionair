@@ -1,0 +1,20 @@
+# InDrive Regular MVP - Переменные окружения
+
+# OpenAI API Key (для будущих расширений)
+OPENAI_API_KEY=your_openai_api_key_here
+
+# Настройки обработки данных
+MAX_MEMORY_USAGE=0.8
+BATCH_SIZE=10000
+LOG_LEVEL=INFO
+
+# Настройки детекции маршрутов
+MIN_CONFIDENCE=0.3
+MIN_FREQUENCY=3
+COORDINATE_PRECISION=3
+TIME_BIN_MINUTES=30
+
+# Настройки веб-интерфейса
+STREAMLIT_SERVER_PORT=8501
+STREAMLIT_SERVER_ADDRESS=localhost
+STREAMLIT_THEME_BASE=light
