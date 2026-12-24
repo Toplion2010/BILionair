@@ -210,3 +210,7 @@ MIT License - см. файл LICENSE для деталей.
 ---
 
 **InDrive Regular MVP** - делаем транспортные данные понятными! 🚗✨
+
+---
+
+Репозиторий ведёт [Сеймур Агаев (Seymur Aghayev)](https://seymur.top).
